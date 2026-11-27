@@ -1,0 +1,3 @@
+- [x] Fix foreground push notification listener in _app.tsx by replacing the one-time promise with a proper onMessage event listener
+- [x] Ensure payload handling is consistent between foreground and background (use payload.data?.title)
+- [ ] Test the notifications after fix
